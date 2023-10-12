@@ -261,10 +261,6 @@ done
                 fi
             done
             if [ "${UPDATE_ANSWER}" == "yes" ]; then
-cat > ~/.ssh/config <<'INNER'
-Host github.com
-    StrictHostKeyChecking no
-INNER
 
                 cd docauposte2;
                 sg docker -c "docker compose stop";
