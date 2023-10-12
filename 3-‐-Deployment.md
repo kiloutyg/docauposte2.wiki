@@ -264,8 +264,8 @@ done
 
                 cd docauposte2;
                 sg docker -c "docker compose stop";
-                git remote set-url --add origin https://github.com/polangres/docauposte2.git;
-                git remote set-url --delete origin git@github.com:polangres/docauposte2.git;
+                git remote set-url --add origin https://github.com/polangres/docauposte2;
+                git remote set-url --delete origin git@github.com:polangres/docauposte2;
                 git fetch origin --force;
                 git reset --hard;
                 git pull --rebase origin main;
